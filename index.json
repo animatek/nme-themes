@@ -2,12 +2,12 @@
   "format": 1,
   "themes": [
     {
-      "name": "Animatek Rack",
-      "file": "animatek-rack.json",
+      "name": "Animatek",
+      "file": "animatek.json",
       "author": "Animatek",
       "official": true,
-      "sha256": "edde61647fae71f38388d366cdfd82f3bc97a5c8171074691d6c791165b3921c",
-      "size": 2982
+      "sha256": "6cca97f6ac4b2d521aca75c5b3b4a82e1013dee98a4917bf47820601d5ca873b",
+      "size": 2972
     },
     {
       "name": "Cubitwig",
@@ -74,6 +74,14 @@
       "size": 2947
     },
     {
+      "name": "Mono",
+      "file": "mono.json",
+      "author": "Animatek",
+      "official": true,
+      "sha256": "e895b977c3d0d70480ed5ecbdc2f9ec932870844a8b9ffa7417ee64c8ece5b4a",
+      "size": 2956
+    },
+    {
       "name": "MothWig",
       "file": "mothwig.json",
       "author": "Animatek",
@@ -102,8 +110,8 @@
       "file": "nord-classic.json",
       "author": "Animatek",
       "official": true,
-      "sha256": "eda17fade1b6c8e4e358c13a41ce0adb72b17a766e7154f1ceae36e0382bbd94",
-      "size": 2937
+      "sha256": "9be5d88fee040f7c8aa4293fb1329bdf16aee2a7c60ed595ffb054d1a90a6f22",
+      "size": 2977
     },
     {
       "name": "Tokyo Night",

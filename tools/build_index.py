@@ -25,7 +25,7 @@ COLOUR = re.compile(r"^#?([0-9a-fA-F]{6}|[0-9a-fA-F]{8})$")
 # NME whose copy differs offers it as an update.
 BUILTIN = {"nomad", "dark", "deep dark", "tokyo night", "gruvbox dark", "dracula", "nord",
            "ghosty", "magnetic revival", "mothwig", "macchiato", "cubitwig", "nord classic",
-           "animatek rack"}
+           "animatek rack", "animatek", "mono"}   # "animatek rack": the old name of "animatek"
 
 
 def check_colours(section, where, errors):
